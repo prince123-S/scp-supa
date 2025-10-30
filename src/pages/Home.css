@@ -1,0 +1,38 @@
+/* SCP List: center buttons */
+.scp-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* center horizontally */
+  gap: 20px;
+}
+
+/* SCP Card */
+.scp-card {
+  background-color: #111827;
+  color: #f9fafb;
+  border-radius: 12px;
+  cursor: pointer;
+  width: 180px;
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.scp-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+/* Thumbnail image */
+.scp-thumbnail {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.scp-class {
+  font-size: 0.9rem;
+  color: #d1d5db;
+}
